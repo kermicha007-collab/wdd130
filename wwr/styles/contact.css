@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #1e51e9;
+    --secondary-color: #e61e43;
+    --accent1-color: #000;
+    --accent2-color: #fff;
+
+    --heading-font: "Times New Roman", "Georgia", serif;
+    --body-font: Arial, Helvetica, sans-serif;
+
+    --logo-size: 100px;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--accent1-color);
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--accent1-color);
+}
+
+header,
+main,
+footer {
+    width: 840px;
+    margin: 0 auto;
+}
+
+main {
+    display: block;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 100px 4fr;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+header img {
+    width: var(--logo-size);
+}
+
+header nav a {
+    display: block;
+    text-decoration: none;
+}
+
+h1,
+h2 {
+    font-family: var(--heading-font);
+    color: var(--accent2-color);
+}
+
+nav,
+p,
+section,
+article {
+    margin: 16px;
+    padding: 8px;
+}
+
+.info {
+    text-align: center;
+
+}
+
+.map iframe {
+    position: relative;
+    width: 500px;
+}
+
+form {
+    position: absolute;
+    top: 500px;
+    right: 10px;
+    display: block;
+    width: 300px;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.employee {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    background-color: #8ceef3;
+    margin-top: 20px;
+}
+
+.employee figure img {
+    width: 100%;
+    padding: 5px;
+    margin-top: 10px;
+}
+
+.socialmedia a {
+    text-decoration: none;
+}
+
+.socialmedia a img {
+    width: 60px;
+    padding: 5px;
+    grid-column: 3/4;
+}
+
+footer {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-items: center;
+}
+
+h1 {
+    color: var(--accent1-color);
+}
+
+h2 {
+    padding: 2px;
+    margin: 3px;
+    text-align: center;
+    grid-column: 1/4;
+}
+
+input,
+textarea,
+select,
+{
+padding: .75rem;
+width: 300px;
+}
+
+button {
+    display: block;
+    border: 1px solid black;
+    background-color: navy;
+    color: aliceblue;
+    width: 100%;
+}
