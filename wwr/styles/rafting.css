@@ -322,9 +322,9 @@ h2 {
 
 .button {
     display: block;
-    border: 1px solid black;
+    border: 1px solid #000;
     background-color: var(--primary-color);
-    color: aliceblue;
+    color: var(--accent2-color);
     width: 30%;
     text-decoration: none;
 }
